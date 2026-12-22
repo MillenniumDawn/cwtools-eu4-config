@@ -116,7 +116,7 @@ trade_good = {
 trade_company = {
 	color = {
 		## cardinality = 3..3
-		int[0..255
+		int[0..255]
 	}
 	
 	provinces = {

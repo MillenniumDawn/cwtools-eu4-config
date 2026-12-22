@@ -62,6 +62,7 @@ event = {
 		goto = <estate>
 
 
+		## cardinality = 1..inf
 		desc = {
 			trigger = {
 				alias_name[trigger] = alias_match_left[trigger]
@@ -69,6 +70,7 @@ event = {
 			desc = localisation
 		}
 		picture = scalar #todo: until such a time as I know how to check this
+		## cardinality = 1..inf
 		picture = {
 			trigger = {
 				alias_name[trigger] = alias_match_left[trigger]

@@ -16,7 +16,7 @@ types = {
 }
 
 dlc_info = {
-	name = localisation_synced
+	name = scalar
 	id = int
 	category = <dlc_categories>
 	## cardinality = 0..1

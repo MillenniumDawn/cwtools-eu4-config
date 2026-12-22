@@ -805,7 +805,7 @@ alias[trigger:doom] = enum[country_tags]
 
 ## scope = country
 ###Returns true if the ruling dynasty of the country is X, or is the same as that of country X.
-alias[trigger:dynasty] = localisation_synced #value[dynasty_name]
+alias[trigger:dynasty] = scalar #value[dynasty_name]
 
 ## scope = country
 ###Returns true if the ruling dynasty of the country is X, or is the same as that of country X.
@@ -817,7 +817,7 @@ alias[trigger:dynasty] = enum[country_tags]
 
 ## scope = country
 ###Returns true if the heirs dynasty of the country is X, or is the same as that of country X.
-alias[trigger:heir_dynasty] = localisation_synced #value[dynasty_name]
+alias[trigger:heir_dynasty] = scalar #value[dynasty_name]
 
 ## scope = country
 ###Returns true if the heirs dynasty of the country is X, or is the same as that of country X.
@@ -1432,7 +1432,7 @@ alias[trigger:has_heir] = bool
 
 ## scope = country
 ###Returns true if the country has an heir (named X).
-alias[trigger:has_heir] = localisation_synced #value[heir_name]
+alias[trigger:has_heir] = scalar #value[heir_name]
 
 ## scope = country
 ###Returns true if the heir flag X is set.
@@ -1468,7 +1468,7 @@ alias[trigger:has_institution] = <institution>
 
 ## scope = { country mercenary_company }
 ###Returns true if the country or mercenary company has the leader "X".
-alias[trigger:has_leader] = localisation_synced #value[leader_name]
+alias[trigger:has_leader] = scalar #value[leader_name]
 
 ## scope = country
 ###Returns true if the country has a leader with at least the specified stats.
@@ -1627,7 +1627,7 @@ alias[trigger:has_removed_fow] = bool
 
 ## scope = country
 ###Returns true if the country has a ruler named "X".
-alias[trigger:has_ruler] = localisation_synced #value[ruler_name]
+alias[trigger:has_ruler] = scalar #value[ruler_name]
 
 ## scope = country
 ###Returns true if the ruler flag X is set for the country.

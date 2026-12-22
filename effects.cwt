@@ -64,6 +64,7 @@ alias[effect:multiply_variable] = {
 alias[effect:multiply_variable] = {
 	which = enum[export_to_variable_data]
 	value = enum[export_to_variable_data]
+	value = float
 }
 
 ## scope = any
@@ -87,6 +88,7 @@ alias[effect:divide_variable] = {
 alias[effect:divide_variable] = {
 	which = enum[export_to_variable_data]
 	value = enum[export_to_variable_data]
+	value = float
 }
 
 ## scope = any
@@ -129,6 +131,7 @@ alias[effect:subtract_variable] = {
 alias[effect:subtract_variable] = {
 	which = enum[export_to_variable_data]
 	value = enum[export_to_variable_data]
+	value = float
 }
 
 ## scope = any

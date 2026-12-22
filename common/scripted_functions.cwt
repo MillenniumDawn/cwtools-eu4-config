@@ -2,6 +2,11 @@
 types = {
 	type[scripted_function] = {
 		path = "game/common/scripted_functions"
+
+		## type_key_filter = { can_add_province_to_hre can_remove_province_from_hre is_possible_hre_province }
+		## push_scope = province
+		subtype[province] = {
+		}
 	}
 }
 

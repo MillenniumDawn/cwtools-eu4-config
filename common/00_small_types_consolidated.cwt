@@ -396,7 +396,7 @@ professionalism_modifier = {
 	## cardinality = 0..1
 	may_return_manpower_on_disband = yes
 	## cardinality = 0..1
-	reserves_organisation = yes
+	reserves_organisation = float
 }
 
 

@@ -17,6 +17,9 @@ alias[effect:enum[scripted_effect_params_dollar]] = {
 	limit = {
 		alias_name[trigger] = alias_match_left[trigger]
 	}
+	# The name may be a scripted effect, which takes its own parameters.
+	## cardinality = 0..inf
+	scalar = scalar
 	alias_name[effect] = alias_match_left[effect]
 }
 

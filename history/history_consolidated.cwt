@@ -14,13 +14,19 @@ types = {
                 scalar = scalar
             }
         }
-		## type_key_filter = celestial_empire
-        subtype[celestial] = {
-        }
-		## type_key_filter = hre
-        subtype[hre] = {
-        }
     }
+	type[celestial_emperor_history] = {
+		path = "game/history/diplomacy"
+		path_file = "celestial_empire.txt"
+		name_from_file = yes
+		type_per_file = yes
+	}
+	type[hre_emperor_history] = {
+		path = "game/history/diplomacy"
+		path_file = "hre.txt"
+		name_from_file = yes
+		type_per_file = yes
+	}
 	#Todo: The name presumably has some requirements, but they are ignored for now
 
 	type[province_history] = {
@@ -116,20 +122,21 @@ diplomacy_history = {
 			end_date = date_field
 		}
 	}
+}
 
-	subtype[celestial] = {
-		## cardinality = 0..inf
-		date_field = {
-			celestial_emperor = enum[country_tags]
-			celestial_emperor = ---
-		}
+celestial_emperor_history = {
+	## cardinality = 0..inf
+	date_field = {
+		celestial_emperor = enum[country_tags]
+		celestial_emperor = ---
 	}
-	subtype[hre] = {
-		## cardinality = 0..inf
-		date_field = {
-			emperor = enum[country_tags]
-			emperor = ---
-		}
+}
+
+hre_emperor_history = {
+	## cardinality = 0..inf
+	date_field = {
+		emperor = enum[country_tags]
+		emperor = ---
 	}
 }
 

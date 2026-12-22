@@ -64,8 +64,10 @@ enums = {
 		dlc024_mug_sprite_pack 
 		dlc024_mul_sprite_pack 
 		dlc024_vij_sprite_pack 
-		dlc028_boh_sprite_pack 
+		dlc028_boh_sprite_pack
+		dlc028_bra_sprite_pack
 		dlc028_bra_sprite_pack_bra
+		dlc028_dan_sprite_pack
 		dlc028_eng_sprite_pack
 		dlc028_eng_sprite_pack_anglois
 		dlc028_fra_sprite_pack 
@@ -136,6 +138,7 @@ enums = {
 		dlc053_spa_sprite_pack 
 		dlc053_spa_sprite_pack 
 		dlc054_fra_sprite_pack 
+		dlc054_pru_sprite_pack
 		dlc054_pru_sprite_pack_bra
 		dlc054_swe_sprite_pack 
 		dlc056_aqu_sprite_pack
@@ -157,7 +160,18 @@ enums = {
 		dlc058_mor_sprite_pack 
 		dlc058_tun_sprite_pack 
 		dlc058_tun_sprite_pack 
-		dlc062_air_sprite_pack 
+		dlc061_aug_sprite_pack
+		dlc061_bav_sprite_pack
+		dlc061_boh_sprite_pack
+		dlc061_han_sprite_pack
+		dlc061_kol_sprite_pack
+		dlc061_mai_sprite_pack
+		dlc061_pal_sprite_pack
+		dlc061_pom_sprite_pack
+		dlc061_sax_sprite_pack
+		dlc061_tri_sprite_pack
+		dlc061_wur_sprite_pack
+		dlc062_air_sprite_pack
 		dlc062_ben_sprite_pack 
 		dlc062_hau_sprite_pack 
 		dlc062_kbo_sprite_pack 

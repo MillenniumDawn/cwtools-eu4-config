@@ -359,7 +359,7 @@ modifiers = {
 	privateer_efficiency = country
 	production_efficiency = country
 	promote_culture_cost = country
-	pronoia_amount_check_influence = country
+	<faction>_influence = country
 	province_trade_power_modifier = province
 	province_trade_power_value = province
 	province_warscore_cost = country
@@ -670,7 +670,7 @@ alias[modifier:move_capital_cost_modifier] = float
 
 ## scope = country
 ### Movement speed in fleet modifier
-alias[modifier:movement_speed_in_fleet_modifier] = int
+alias[modifier:movement_speed_in_fleet_modifier] = float
 
 ## scope = country
 ### yearly_authority
@@ -1756,7 +1756,7 @@ alias[modifier:is_mamluks_modifier] = bool
 alias[modifier:influence_to_vassal_elevation_cost] = int
 
 ## scope = country
-alias[modifier:pronoia_amount_check_influence] = int
+alias[modifier:<faction>_influence] = float
 
 ## scope = country
 alias[modifier:reverse_relation_with_heretic_religion] = int
